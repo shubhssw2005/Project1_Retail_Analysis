@@ -1,0 +1,168 @@
+Customer_ID,Customer_Name,Customer_Segment,City,Region
+CUST_002,Vivaan Pillai,Consumer,Bangalore,South
+CUST_003,Priya Mukherjee,Home Office,Chennai,South
+CUST_004,Krishna Joshi,Home Office,Hyderabad,South
+CUST_005,Manoj Tripathi,Corporate,Hyderabad,South
+CUST_006,Sai Jain,Home Office,Chennai,South
+CUST_008,Sai Chatterjee,Consumer,Chennai,South
+CUST_009,Advait Dubey,Consumer,Hyderabad,South
+CUST_010,Manish Verma,Home Office,Chennai,East
+CUST_012,Sunita Tripathi,Consumer,Mumbai,West
+CUST_013,Sneha Mukherjee,Home Office,Bangalore,South
+CUST_014,Swati Pillai,Consumer,Bangalore,South
+CUST_015,Usha Sharma,Consumer,Bangalore,South
+CUST_016,Kavita Malhotra,Consumer,Delhi,West
+CUST_017,Ajay Jain,Home Office,Delhi,East
+CUST_018,Pooja Pillai,Consumer,Bangalore,South
+CUST_019,Ishaan Chatterjee,Consumer,Chennai,South
+CUST_021,Reyansh Gupta,Corporate,Bangalore,South
+CUST_022,Aadhya Joshi,Consumer,Chennai,East
+CUST_023,Shreya Menon,Consumer,Chennai,South
+CUST_024,Manish Nair,Home Office,Bangalore,South
+CUST_025,Usha Patel,Corporate,Hyderabad,East
+CUST_026,Rekha Pandey,Consumer,Delhi,South
+CUST_027,Vikram Mehta,Consumer,Chennai,South
+CUST_028,Aadhya Gupta,Home Office,Kolkata,East
+CUST_029,Rohit Iyer,Consumer,Bangalore,South
+CUST_031,Nikhil Bose,Consumer,Pune,South
+CUST_033,Aditya Mukherjee,Home Office,Delhi,North
+CUST_034,Anita Iyer,Consumer,Chennai,South
+CUST_035,Sai Mukherjee,Consumer,Hyderabad,South
+CUST_036,Reyansh Bansal,Corporate,Chennai,South
+CUST_037,Trisha Pandey,Home Office,Mumbai,West
+CUST_038,Deepak Agarwal,Home Office,Chennai,South
+CUST_039,Shaurya Agarwal,Corporate,Chennai,South
+CUST_040,Shreya Chatterjee,Home Office,Bangalore,South
+CUST_041,Ravi Pillai,Corporate,Mumbai,West
+CUST_042,Ajay Kumar,Corporate,Chennai,South
+CUST_044,Vikram Reddy,Corporate,Chennai,South
+CUST_045,Shaurya Pandey,Consumer,Mumbai,West
+CUST_046,Aadhya Pillai,Home Office,Bangalore,West
+CUST_047,Deepak Mukherjee,Corporate,Mumbai,West
+CUST_048,Manoj Naidu,Consumer,Chennai,South
+CUST_049,Sushma Singh,Consumer,Kolkata,East
+CUST_050,Advait Patel,Corporate,Bangalore,South
+CUST_051,Usha Naidu,Consumer,Chennai,South
+CUST_052,Meera Pillai,Corporate,Kolkata,West
+CUST_053,Arjun Chatterjee,Home Office,Mumbai,South
+CUST_054,Nikhil Naidu,Home Office,Chennai,South
+CUST_055,Pranav Mishra,Home Office,Hyderabad,South
+CUST_056,Meera Pandey,Consumer,Kolkata,South
+CUST_058,Krishna Reddy,Consumer,Delhi,North
+CUST_060,Ananya Jain,Corporate,Kolkata,East
+CUST_061,Karan Mittal,Corporate,Bangalore,South
+CUST_063,Krishna Dubey,Corporate,Chennai,North
+CUST_065,Kavita Singh,Corporate,Hyderabad,South
+CUST_066,Ayaan Chopra,Home Office,Bangalore,South
+CUST_068,Lata Jain,Corporate,Chennai,South
+CUST_070,Aadhya Bansal,Corporate,Pune,South
+CUST_071,Manish Pandey,Corporate,Delhi,South
+CUST_072,Rajesh Nair,Consumer,Mumbai,West
+CUST_074,Manoj Mehta,Corporate,Bangalore,South
+CUST_075,Manoj Tripathi,Corporate,Chennai,South
+CUST_076,Kavita Pillai,Consumer,Chennai,South
+CUST_077,Anita Krishnan,Corporate,Kolkata,East
+CUST_078,Ayaan Iyer,Corporate,Hyderabad,South
+CUST_081,Rekha Nair,Consumer,Hyderabad,West
+CUST_082,Suresh Kapoor,Corporate,Hyderabad,South
+CUST_083,Suresh Joshi,Corporate,Bangalore,South
+CUST_085,Sushma Dubey,Consumer,Chennai,South
+CUST_086,Manish Bose,Consumer,Chennai,North
+CUST_087,Ishaan Agarwal,Consumer,Bangalore,South
+CUST_088,Kavita Malhotra,Home Office,Chennai,South
+CUST_089,Vikram Srivastava,Consumer,Chennai,East
+CUST_091,Amit Verma,Home Office,Kolkata,East
+CUST_092,Ayaan Agarwal,Corporate,Mumbai,South
+CUST_093,Sushma Rao,Home Office,Bangalore,South
+CUST_094,Priya Singh,Corporate,Bangalore,South
+CUST_095,Priya Gupta,Corporate,Chennai,South
+CUST_096,Sai Mishra,Corporate,Chennai,South
+CUST_097,Manju Kumar,Corporate,Kolkata,East
+CUST_098,Kavita Tripathi,Consumer,Delhi,North
+CUST_102,Ananya Srivastava,Consumer,Bangalore,South
+CUST_103,Manish Jain,Corporate,Delhi,North
+CUST_104,Pranav Tripathi,Consumer,Kolkata,East
+CUST_105,Kavita Bose,Consumer,Bangalore,South
+CUST_106,Sunita Rao,Consumer,Hyderabad,South
+CUST_107,Meera Agarwal,Corporate,Kolkata,East
+CUST_108,Swati Srivastava,Home Office,Bangalore,South
+CUST_109,Swati Mehta,Consumer,Delhi,East
+CUST_111,Arjun Krishnan,Consumer,Hyderabad,South
+CUST_112,Vivaan Mukherjee,Home Office,Delhi,North
+CUST_113,Karan Mukherjee,Home Office,Chennai,South
+CUST_114,Aarav Kumar,Consumer,Bangalore,South
+CUST_115,Sunita Singh,Corporate,Chennai,West
+CUST_116,Advait Kumar,Consumer,Bangalore,South
+CUST_117,Aditya Krishnan,Corporate,Bangalore,South
+CUST_118,Arjun Dubey,Consumer,Chennai,South
+CUST_119,Priya Pillai,Consumer,Chennai,South
+CUST_120,Ravi Mishra,Consumer,Chennai,South
+CUST_121,Pranav Tripathi,Consumer,Bangalore,South
+CUST_122,Krishna Tiwari,Consumer,Kolkata,East
+CUST_123,Priya Tiwari,Home Office,Mumbai,West
+CUST_124,Usha Goel,Consumer,Hyderabad,East
+CUST_126,Reyansh Jain,Consumer,Bangalore,South
+CUST_127,Shreya Jain,Consumer,Chennai,South
+CUST_128,Sneha Pandey,Corporate,Bangalore,South
+CUST_130,Manoj Joshi,Home Office,Chennai,South
+CUST_131,Vihaan Mittal,Corporate,Delhi,West
+CUST_132,Rekha Krishnan,Consumer,Delhi,North
+CUST_133,Usha Joshi,Corporate,Mumbai,West
+CUST_134,Priya Bose,Consumer,Chennai,South
+CUST_135,Advik Tripathi,Consumer,Bangalore,South
+CUST_136,Swati Shah,Consumer,Bangalore,North
+CUST_137,Anjali Kapoor,Corporate,Mumbai,West
+CUST_138,Trisha Pandey,Corporate,Kolkata,East
+CUST_140,Swati Joshi,Corporate,Bangalore,South
+CUST_141,Vihaan Tripathi,Consumer,Hyderabad,South
+CUST_142,Sushma Sharma,Home Office,Hyderabad,South
+CUST_143,Sai Reddy,Home Office,Mumbai,West
+CUST_144,Shaurya Goel,Home Office,Delhi,North
+CUST_145,Amit Tiwari,Corporate,Pune,West
+CUST_147,Vihaan Malhotra,Consumer,Bangalore,South
+CUST_148,Aadhya Sharma,Consumer,Mumbai,West
+CUST_150,Lata Pandey,Home Office,Delhi,North
+CUST_151,Diya Jain,Consumer,Bangalore,South
+CUST_152,Ajay Mishra,Consumer,Bangalore,South
+CUST_153,Ishaan Bose,Home Office,Bangalore,South
+CUST_154,Diya Chatterjee,Consumer,Hyderabad,South
+CUST_155,Vihaan Tripathi,Consumer,Delhi,South
+CUST_157,Vihaan Singh,Consumer,Kolkata,East
+CUST_158,Karan Tiwari,Consumer,Hyderabad,South
+CUST_159,Suresh Srivastava,Corporate,Delhi,North
+CUST_160,Shaurya Singh,Consumer,Mumbai,West
+CUST_161,Suresh Gupta,Home Office,Chennai,East
+CUST_162,Vandana Kapoor,Home Office,Bangalore,West
+CUST_163,Arjun Kumar,Consumer,Chennai,South
+CUST_164,Manoj Reddy,Home Office,Delhi,West
+CUST_165,Meera Mehta,Corporate,Pune,West
+CUST_166,Nikhil Reddy,Home Office,Bangalore,South
+CUST_167,Karan Patel,Corporate,Chennai,South
+CUST_168,Sanjay Gupta,Home Office,Chennai,South
+CUST_170,Nisha Nair,Corporate,Chennai,South
+CUST_171,Pranav Naidu,Consumer,Delhi,North
+CUST_173,Meera Shah,Home Office,Bangalore,South
+CUST_174,Ravi Rao,Home Office,Bangalore,South
+CUST_175,Deepika Naidu,Consumer,Bangalore,East
+CUST_176,Kavita Kumar,Consumer,Bangalore,East
+CUST_177,Aarav Pandey,Consumer,Delhi,North
+CUST_178,Sanjay Joshi,Consumer,Delhi,North
+CUST_179,Arjun Tripathi,Consumer,Chennai,South
+CUST_180,Pranav Dubey,Corporate,Pune,West
+CUST_181,Ananya Shah,Consumer,Bangalore,South
+CUST_183,Priya Agarwal,Consumer,Kolkata,South
+CUST_184,Diya Malhotra,Consumer,Bangalore,South
+CUST_185,Swati Tripathi,Corporate,Kolkata,East
+CUST_186,Sunita Rao,Consumer,Bangalore,West
+CUST_187,Sanjay Srivastava,Consumer,Bangalore,South
+CUST_188,Aarav Rao,Corporate,Hyderabad,South
+CUST_189,Ravi Joshi,Home Office,Pune,West
+CUST_190,Krishna Nair,Corporate,Mumbai,West
+CUST_192,Geeta Chopra,Corporate,Pune,South
+CUST_193,Trisha Iyer,Consumer,Bangalore,South
+CUST_194,Manish Chatterjee,Consumer,Bangalore,South
+CUST_196,Pranav Nair,Consumer,Chennai,South
+CUST_197,Suresh Mishra,Home Office,Mumbai,West
+CUST_198,Ananya Singh,Consumer,Hyderabad,South
+CUST_199,Sai Jain,Corporate,Kolkata,South
+CUST_200,Sushma Pillai,Home Office,Hyderabad,South

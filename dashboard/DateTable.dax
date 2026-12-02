@@ -1,0 +1,15 @@
+DimDate =
+VAR MinDate = MIN ( FactSales[Order_Date] )
+VAR MaxDate = MAX ( FactSales[Order_Date] )
+RETURN
+ADDCOLUMNS (
+    CALENDAR ( MinDate, MaxDate ),
+    "Year", YEAR ( [Date] ),
+    "Month Number", MONTH ( [Date] ),
+    "Month Name", FORMAT ( [Date], "MMMM" ),
+    "Quarter", "Q" & QUARTER ( [Date] ),
+    "Quarter Year", "Q" & QUARTER ( [Date] ) & "-" & YEAR ( [Date] ),
+    "Day of Week", FORMAT ( [Date], "dddd" ),
+    "Week Number", WEEKNUM ( [Date], 2 ),
+    "Is Weekend", WEEKDAY ( [Date], 2 ) >= 6
+)

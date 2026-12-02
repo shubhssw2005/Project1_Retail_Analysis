@@ -1,0 +1,36 @@
+{
+  "name": "Retail Analytics",
+  "dataColors": [
+    "#1F4E78",
+    "#00A6A6",
+    "#70AD47",
+    "#FFC000",
+    "#ED7D31",
+    "#5B9BD5",
+    "#A5A5A5",
+    "#4472C4"
+  ],
+  "background": "#F4F7FB",
+  "foreground": "#243447",
+  "tableAccent": "#1F4E78",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 12,
+            "fontColor": { "solid": { "color": "#243447" } }
+          }
+        ],
+        "labels": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 10,
+            "fontColor": { "solid": { "color": "#243447" } }
+          }
+        ]
+      }
+    }
+  }
+}

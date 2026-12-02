@@ -1,0 +1,176 @@
+// Fact table: FactSales; related dimensions: DimCustomer, DimProduct, DimDate
+
+Total Revenue =
+SUM ( FactSales[Sales] )
+
+Total Profit =
+SUM ( FactSales[Profit] )
+
+Total Orders =
+DISTINCTCOUNT ( FactSales[Order_ID] )
+
+Total Customers =
+DISTINCTCOUNT ( DimCustomer[Customer_ID] )
+
+Total Products =
+DISTINCTCOUNT ( DimProduct[Product_ID] )
+
+Total Units Sold =
+SUM ( FactSales[Quantity] )
+
+Average Order Value =
+DIVIDE ( [Total Revenue], [Total Orders], 0 )
+
+Revenue per Customer =
+DIVIDE ( [Total Revenue], [Total Customers], 0 )
+
+Profit Margin % =
+DIVIDE ( [Total Profit], [Total Revenue], 0 ) * 100
+
+Average Discount % =
+AVERAGE ( FactSales[Discount] ) * 100
+
+Return Count =
+CALCULATE (
+    [Total Orders],
+    FactSales[Is_Return] = 1
+)
+
+Return Rate % =
+DIVIDE ( [Return Count], [Total Orders], 0 ) * 100
+
+Total Shipping Cost =
+SUM ( FactSales[Shipping_Cost] )
+
+Revenue PY =
+CALCULATE (
+    [Total Revenue],
+    DATEADD ( DimDate[Date], -1, YEAR )
+)
+
+Revenue YoY % =
+DIVIDE ( [Total Revenue] - [Revenue PY], [Revenue PY], 0 ) * 100
+
+Profit PY =
+CALCULATE (
+    [Total Profit],
+    DATEADD ( DimDate[Date], -1, YEAR )
+)
+
+Profit YoY % =
+DIVIDE ( [Total Profit] - [Profit PY], [Profit PY], 0 ) * 100
+
+Revenue MTD =
+CALCULATE (
+    [Total Revenue],
+    DATESMTD ( DimDate[Date] )
+)
+
+YTD Revenue =
+CALCULATE (
+    [Total Revenue],
+    DATESYTD ( DimDate[Date] )
+)
+
+Running Revenue =
+CALCULATE (
+    [Total Revenue],
+    FILTER (
+        ALL ( DimDate ),
+        DimDate[Date] <= MAX ( DimDate[Date] )
+    )
+)
+
+Category Revenue =
+CALCULATE (
+    [Total Revenue],
+    ALL ( DimProduct[Category] )
+)
+
+Category Share % =
+DIVIDE (
+    [Total Revenue],
+    CALCULATE ( [Total Revenue], ALL ( DimProduct[Category] ) ),
+    0
+) * 100
+
+Region Share % =
+DIVIDE (
+    [Total Revenue],
+    CALCULATE ( [Total Revenue], ALL ( DimCustomer[Region] ) ),
+    0
+) * 100
+
+Product Rank =
+RANKX (
+    ALL ( DimProduct[Product_Name] ),
+    [Total Revenue],
+    ,
+    DESC,
+    DENSE
+)
+
+Top 10 Product Revenue =
+CALCULATE (
+    [Total Revenue],
+    TOPN ( 10, ALL ( DimProduct[Product_Name] ), [Total Revenue], DESC )
+)
+
+Customer Rank =
+RANKX (
+    ALL ( DimCustomer[Customer_ID] ),
+    [Total Revenue],
+    ,
+    DESC,
+    DENSE
+)
+
+Repeat Customer Count =
+COUNTROWS (
+    FILTER (
+        VALUES ( DimCustomer[Customer_ID] ),
+        CALCULATE ( [Total Orders] ) > 1
+    )
+)
+
+Customer Revenue =
+[Total Revenue]
+
+Pareto Revenue % =
+VAR CustomerRevenue =
+    ADDCOLUMNS (
+        ALLSELECTED ( DimCustomer[Customer_ID] ),
+        "@Revenue", CALCULATE ( [Total Revenue] )
+    )
+VAR TotalCustomerRevenue =
+    SUMX ( CustomerRevenue, [@Revenue] )
+VAR Top20Count =
+    CEILING ( COUNTROWS ( CustomerRevenue ) * 0.20, 1 )
+VAR TopCustomerRevenue =
+    SUMX (
+        TOPN ( Top20Count, CustomerRevenue, [@Revenue], DESC ),
+        [@Revenue]
+    )
+RETURN
+DIVIDE ( TopCustomerRevenue, TotalCustomerRevenue, 0 ) * 100
+
+RFM Recency =
+VAR LastOrderDate =
+    CALCULATE (
+        MAX ( FactSales[Order_Date] ),
+        ALLEXCEPT ( DimCustomer, DimCustomer[Customer_ID] )
+    )
+RETURN
+DATEDIFF ( LastOrderDate, MAX ( DimDate[Date] ), DAY )
+
+RFM Frequency =
+CALCULATE (
+    DISTINCTCOUNT ( FactSales[Order_ID] ),
+    ALLEXCEPT ( DimCustomer, DimCustomer[Customer_ID] )
+)
+
+RFM Monetary =
+CALCULATE (
+    [Total Revenue],
+    ALLEXCEPT ( DimCustomer, DimCustomer[Customer_ID] )
+)
