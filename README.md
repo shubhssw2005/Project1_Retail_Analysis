@@ -1,11 +1,11 @@
-# 🛒 Project 1 — Retail Analytics
+#  Project 1 — Retail Analytics
 
 > End-to-end retail sales analysis covering dataset profiling, cleaning,
 > feature engineering, exploratory analysis, and SQL-based business intelligence.
 
 ---
 
-## 📌 Business Problem Statement
+##  Business Problem Statement
 
 A multi-city Indian retail business wants to understand its sales performance
 across product categories, regions, customer segments, and time periods.
@@ -19,7 +19,7 @@ The goal is to identify:
 
 ---
 
-## 📂 Dataset Description
+##  Dataset Description
 
 | Attribute        | Detail                                      |
 |------------------|---------------------------------------------|
@@ -43,7 +43,7 @@ The goal is to identify:
 
 ---
 
-## 🗂️ Folder Structure
+##  Folder Structure
 
 ```
 Project1_Retail_Analytics/
@@ -118,7 +118,7 @@ Project1_Retail_Analytics/
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Tool / Library   | Purpose                              |
 |------------------|--------------------------------------|
@@ -131,7 +131,7 @@ Project1_Retail_Analytics/
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ### Prerequisites
 ```bash
@@ -157,7 +157,7 @@ Import `transformed_retail_sales.csv` into PostgreSQL or SQLite as a table named
 
 ---
 
-## 📊 KPIs Tracked
+##  KPIs Tracked
 
 | KPI                        | Description                                     |
 |----------------------------|-------------------------------------------------|
@@ -185,7 +185,7 @@ Import `transformed_retail_sales.csv` into PostgreSQL or SQLite as a table named
 
 ---
 
-## 📈 Visualisations Produced
+##  Visualisations Produced
 
 | # | Chart                              | Insight Focus                     |
 |---|------------------------------------|------------------------------------|
@@ -204,7 +204,7 @@ Import `transformed_retail_sales.csv` into PostgreSQL or SQLite as a table named
 
 ---
 
-## 🗃️ SQL Analysis Summary
+##  SQL Analysis Summary
 
 The `sql/retail_analysis.sql` file contains **30 queries** organised into:
 
@@ -224,6 +224,6 @@ month-over-month growth, and product ranking within category.
 
 ---
 
-## 👤 Author
+##  Author
 
 Internship Data Analytics Project — Retail Project, Days 21–35.
